@@ -1,0 +1,1 @@
+# ameyy.aku.minta.maaf.yaaa
